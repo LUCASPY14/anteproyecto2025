@@ -1,0 +1,18 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+/static/
+/media/
+.env
+*.log
+
+# VS Code
+.vscode/
+
+# Virtual environment
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
